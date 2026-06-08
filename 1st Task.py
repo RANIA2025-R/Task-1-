@@ -1,0 +1,6 @@
+print("This is firsttask file")
+print("Item 1 = EGP 25\n Item 2 = EGP 40\n Item 3 = EGP 15")
+print("Budget = EGP 100")
+Print("Cost = Item 1 + Item 2 + Item 3")
+Print("Comparison = Budget - Total")
+print("Difference: EGP 20")
